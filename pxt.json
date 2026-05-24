@@ -1,8 +1,10 @@
 {
     "name": "custom-scoreboard",
     "version": "0.0.1",
-    "description": "Custom Scoreboard extension for MakeCode - add sprites to your scoreboard",
+    "description": "Custom Scoreboard extension for MakeCode Arcade - add custom sprites next to your score",
     "license": "MIT",
+    "repository": "https://github.com/casparthecoder/make-code-custom-scoreboard",
+    "author": "casparthecoder",
     "dependencies": {
         "core": "*",
         "device": "*"
@@ -12,11 +14,12 @@
         "README.md"
     ],
     "testFiles": [],
+    "public": true,
+    "target": "arcade",
     "targetVersions": {
         "target": "6.0.0"
     },
     "supportedTargets": [
         "arcade"
-    ],
-    "preferredEditor": "tsprj"
+    ]
 }
