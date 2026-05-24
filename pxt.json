@@ -1,0 +1,22 @@
+{
+    "name": "custom-scoreboard",
+    "version": "0.0.1",
+    "description": "Custom Scoreboard extension for MakeCode - add sprites to your scoreboard",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "device": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [],
+    "targetVersions": {
+        "target": "6.0.0"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
